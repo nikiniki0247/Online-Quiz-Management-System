@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Online Quiz System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">Q</div>
+                <span>QuizMaster</span>
+            </div>
+
+            <p class="menu-label">MENU</p>
+
+            <nav>
+                <a href="#" class="nav-link active">
+                    <span>⌂</span> Dashboard
+                </a>
+                <a href="#" class="nav-link">
+                    <span>▤</span> Take Quiz
+                </a>
+                <a href="#" class="nav-link">
+                    <span>ⓘ</span> About
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile-avatar">S</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Quiz Participant</small>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <div class="topbar">
+                <div>
+                    <p class="eyebrow">LEARNING PLATFORM</p>
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="topbar-tag">● System Online</div>
+            </div>
+
+            <!-- Welcome Screen -->
+            <section id="start-screen">
+
+                <div class="hero-card">
+                    <div class="hero-content">
+                        <span class="hero-tag">✦ KNOWLEDGE CHALLENGE</span>
+                        <h2>Ready to test<br>your knowledge?</h2>
+                        <p>
+                            Challenge yourself with our interactive
+                            quiz and discover how much you know.
+                        </p>
+                        <button id="start-btn" class="primary-btn">
+                            Start Quiz <span>→</span>
+                        </button>
+                    </div>
+                    <div class="hero-decoration">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="hero-symbol">Q</div>
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quiz Overview</h2>
+                        <p>Your learning activity at a glance.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple">▤</div>
+                        <p>Total Questions</p>
+                        <h3>10</h3>
+                        <small>In this quiz</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">◷</div>
+                        <p>Quiz Duration</p>
+                        <h3>Flexible</h3>
+                        <small>No time limit</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">✓</div>
+                        <p>Quiz Type</p>
+                        <h3>MCQ</h3>
+                        <small>Multiple choice</small>
+                    </div>
+                </div>
+
+                <div class="bottom-banner">
+                    <div>
+                        <h3>Every question is an opportunity to learn.</h3>
+                        <p>Stay focused, think smart and give it your best!</p>
+                    </div>
+                    <span>✦</span>
+                </div>
+
+            </section>
+
+            <!-- Quiz Screen -->
+            <section id="quiz-screen" class="hidden">
+
+                <div class="quiz-heading">
+                    <div>
+                        <p class="eyebrow">KNOWLEDGE CHALLENGE</p>
+                        <h2>Test Your Knowledge</h2>
+                    </div>
+                    <div class="quiz-badge">● In Progress</div>
+                </div>
+
+                <div class="quiz-info">
+                    <span id="question-number">Question 1 of 10</span>
+                    <span id="score-display">Score: 0</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress"></div>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-label">YOUR QUESTION</span>
+                    <h2 id="question"></h2>
+                    <p class="instruction">Select one correct answer from the options below.</p>
+                    <div id="options"></div>
+                    <div id="answer-feedback" class="answer-feedback hidden"></div>
+                    <div class="quiz-footer">
+                        <span>Choose carefully!</span>
+                        <button id="next-btn" class="primary-btn" disabled>
+                            Next Question →
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Result Screen -->
+            <section id="result-screen" class="hidden">
+                <div class="result-card">
+                    <div class="result-icon">🏆</div>
+                    <p class="eyebrow">QUIZ COMPLETED</p>
+                    <h2>Great Effort!</h2>
+                    <p id="final-score" class="final-score"></p>
+                    <p id="result-message"></p>
+                    <div id="review-container"></div>
+                    <button id="restart-btn" class="primary-btn">
+                        Retake Quiz ↻
+                    </button>
+                </div>
+            </section>
+
+            <footer>
+                <span>QuizMaster</span>
+                <span>Online Quiz Management System © 2026</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
