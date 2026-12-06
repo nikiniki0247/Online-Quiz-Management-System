@@ -113,17 +113,16 @@ startBtn.addEventListener("click", startQuiz);
 restartBtn.addEventListener("click", startQuiz);
 
 function startQuiz() {
-
     currentQuestion = 0;
     score = 0;
     selectedAnswer = null;
     userAnswers = [];
 
+    questions.sort(() => Math.random() - 0.5);
+
     startScreen.classList.add("hidden");
     resultScreen.classList.add("hidden");
     quizScreen.classList.remove("hidden");
-
-    reviewContainer.innerHTML = "";
 
     showQuestion();
 }
